@@ -14,7 +14,7 @@ Every message to a CEO should answer six things. This is universal — regardles
 
 | # | Element | The CEO question it answers |
 |---|---|---|
-| 1. | **Ask** | What exactly do you need from me? A decision, budget approval, air cover, an introduction? Be specific. If I don't know this in the first sentence, I'm already frustrated. |
+| 1. | **Ask** | What exactly do you need from CEO? A decision, budget approval, air cover, an introduction? Be specific. You should make sure you communicate this in the first sentence. |
 | 2. | **Recommendation + alternatives** | What do you recommend — and what did you consider instead? One sentence per alternative is enough. You don't need to sell the alternatives, just show they were considered. This is what separates a recommendation from an opinion. |
 | 3. | **Business case** | What do we get for this? Not the cost — the return. What becomes possible, faster, or better if this is approved? One concrete outcome, not a list. |
 | 4. | **Stakes** | What happens if we do nothing? Risk, cost, a closing window, a deadline. The downside is often more persuasive than the upside. |
