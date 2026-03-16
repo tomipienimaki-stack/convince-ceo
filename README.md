@@ -1,10 +1,27 @@
 # Convince Your CEO
 
-A Claude skill for convincing CEO. Craft messages that land written from a real CEO's perspective, calibrated for how your specific CEO thinks.
+A Claude skill for crafting messages that land — written from a real CEO's perspective, calibrated for how your specific CEO thinks.
 
 ## What this does
 
 Most advice on "communicating with leadership" focuses on what to say. This skill focuses on how your CEO actually reads and evaluates what you send — and builds your message accordingly.
+
+It combines two layers:
+
+## The CEO base layer
+
+Every message to a CEO should answer six things. This is universal — regardless of personality type. MBTI adjusts the order and tone, not whether these are present.
+
+| # | Element | The CEO question it answers |
+|---|---|---|
+| 1. | **Ask** | What exactly do you need from me? A decision, budget approval, air cover, an introduction? Be specific. If I don't know this in the first sentence, I'm already frustrated. |
+| 2. | **Recommendation + alternatives** | What do you recommend — and what did you consider instead? One sentence per alternative is enough. You don't need to sell the alternatives, just show they were considered. This is what separates a recommendation from an opinion. |
+| 3. | **Business case** | What do we get for this? Not the cost — the return. What becomes possible, faster, or better if this is approved? One concrete outcome, not a list. |
+| 4. | **Stakes** | What happens if we do nothing? Risk, cost, a closing window, a deadline. The downside is often more persuasive than the upside. |
+| 5. | **One anchor** | One number or fact that makes this concrete. Not a spreadsheet — one anchor that tells me the scale of this relative to something I already understand. |
+| 6. | **Why me** | Why does this require my involvement and not someone else's? Show me you've solved what you could solve yourself. |
+
+---
 
 It combines two layers:
 
