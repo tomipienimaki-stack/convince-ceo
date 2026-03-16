@@ -1,6 +1,6 @@
 # Convince Your CEO
 
-A Claude skill for crafting messages that land — written from a real CEO's perspective, calibrated for how your specific CEO thinks.
+A Claude skill for convincing CEO. Craft messages that land written from a real CEO's perspective, calibrated for how your specific CEO thinks.
 
 ## What this does
 
